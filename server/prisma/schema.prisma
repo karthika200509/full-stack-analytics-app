@@ -1,0 +1,14 @@
+datasource db {
+  provider = "sqlite"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model TrafficRecord {
+  id          Int    @id @default(autoincrement())
+  month       String
+  visitors    Int
+  conversions Int
+}
